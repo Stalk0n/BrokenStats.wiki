@@ -49,8 +49,9 @@ BrokenStats to aplikacja desktopowa dla graczy gry MMO RPG umożliwiająca zbier
 
 # Lista pracy:
 ## 1 Tydzień
- Implementacja sniffera, podstawowe UI i projekt bazy danych.
+ Podjęcie decyzji o temacie i kierunku projektu oraz o składzie osobowym grupy.
 ## 2 Tydzień
+ Implementacja sniffera, podstawowe UI i projekt bazy danych.
  Rozbudowa sniffera o filtrowanie pakietów zawierających istotne dane, rozwój UI wizualizującego proces filtrowania.
 ## 3 Tydzień
  Rozpoznanie odpowiednich pakietów i implementacja mechanizmu ich wyłapywania, dalszy rozwój interfejsu użytkownika.

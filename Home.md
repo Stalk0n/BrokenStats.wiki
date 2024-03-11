@@ -4,7 +4,7 @@ BrokenStats to aplikacja desktopowa dla graczy gry MMO RPG umożliwiająca zbier
 ![976fb3c11dfd4115a267b6efc9c355be](https://github.com/Stalk0n/BrokenStats/assets/114753995/2dfd94df-8bd8-4402-8cc2-105f3ad49b8f)
 
 
-# Założenia aplikacji
+# Założenia aplikacji:
  
 
 # 1. Sniffer:

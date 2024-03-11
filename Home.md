@@ -46,24 +46,25 @@ BrokenStats to aplikacja desktopowa dla graczy gry MMO RPG umożliwiająca zbier
  Aplikacja zbiera i prezentuje statystyki dotyczące trafień, pozycji w drużynie oraz profesji graczy, co pozwala na lepsze zrozumienie mechaniki gry i taktyk przeciwników.
 
 
-Lista pracy:
-1.
+
+# Lista pracy:
+## 1.
  Implementacja sniffera, podstawowe UI i projekt bazy danych.
-2. 
+## 2. 
  Rozbudowa sniffera o filtrowanie pakietów zawierających istotne dane, rozwój UI wizualizującego proces filtrowania.
-3.
+## 3.
  Rozpoznanie odpowiednich pakietów i implementacja mechanizmu ich wyłapywania, dalszy rozwój interfejsu użytkownika.
-4.
+## 4.
  Obróbka pakietów w czasie rzeczywistym i przekazywanie danych do bazy, ulepszanie UI pod kątem wygodnego monitorowania procesu.
-5.
+## 5.
  Projektowanie i implementacja bazy danych do przechowywania zebranych informacji, dalsze doskonalenie UI wizualizującego dane.
-6.
+## 6.
  Planowanie i realizacja interfejsu graficznego do prezentacji interesujących danych, integracja z bazą danych.
-7.
+## 7.
  Aktualizacja danych w czasie rzeczywistym, dalszy rozwój interfejsu graficznego pod kątem dynamicznego wyświetlania danych.
-8.
+## 8.
  Dodanie funkcji generowania podsumowania sesji, tworzenie interaktywnego UI umożliwiającego zapis i przeglądanie podsumowań.
-9.
+## 9.
  Implementacja możliwości wczytania i kontynuacji sesji, ulepszanie interfejsu użytkownika dla wygodnego zarządzania sesjami.
-10.
+## 10.
  Rozbudowa funkcji zbierania statystyk, integracja z UI do prezentacji statystyk trafień, pozycji i profesji w drużynie gracza.

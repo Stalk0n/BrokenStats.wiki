@@ -12,7 +12,7 @@ Skład osobowy:
  
 
 # 1. Sniffer:
- BrokenStats wykorzystuje sniffer do zbierania pakietów sieciowych i na jego podstawie odczytuje dane z gry 
+ BrokenStats wykorzystuje sniffer do zbierania pakietów sieciowych i na jego podstawie odczytuje dane z gry.
 
   
 
@@ -55,19 +55,20 @@ Skład osobowy:
 ## 1 Tydzień
  Podjęcie decyzji o temacie i kierunku projektu oraz o składzie osobowym grupy.
 ## 2 Tydzień
- Implementacja sniffera, podstawowe UI i projekt bazy danych.
- Rozbudowa sniffera o filtrowanie pakietów zawierających istotne dane.
- Implementacja podstawowej bazy danych.
+ - Implementacja sniffera, podstawowe UI i projekt bazy danych.
+ - Rozbudowa sniffera o filtrowanie pakietów zawierających dane z walk.
 ## 3 Tydzień
- Nauka wielowątkowości, rozróżniania pakietów oraz możliwości ich filtracji i obróbki.
- Podział sniffera na mniejsze podfunkcje.
- Próba połączenia sniffera z interfejsem graficznym i podstawową bazą danych.
+ - Nauka wielowątkowości, rozróżniania pakietów oraz możliwości ich filtracji i obróbki.
+ - Podział sniffera na mniejsze podfunkcje.
+ - Próba połączenia sniffera z interfejsem graficznym i podstawową bazą danych.
 ## 4 Tydzień
- Implementacja wielowątkowości, by sniffer mógł bezproblemowo działać w tle nie zakłócając działania UI. 
- Rozwój UI.
- Implementacja właściwej bazy danych oraz rodzielenie przynajmniej dwóch rodzajów danych do dwóch odrębnych tabel.
+ - Implementacja wielowątkowości, by sniffer mógł bezproblemowo działać w tle nie zakłócając działania UI. 
+ - Rozwój UI.
+ - Implementacja właściwej bazy danych oraz rozdzielenie przynajmniej dwóch rodzajów danych do dwóch odrębnych tabel.
 ## 5 Tydzień
- Rozpoznanie odpowiednich pakietów i implementacja mechanizmu ich wyłapywania, dalszy rozwój interfejsu użytkownika.
+ - Rozpoznanie odpowiednich pakietów i implementacja mechanizmu ich wyłapywania.
+ - Sprawdzanie poprawności wprowadzanych danych, rzucanie wyjątków.
+ - Dalszy rozwój interfejsu użytkownika.
 ## 6 Tydzień
  Obróbka pakietów w czasie rzeczywistym i przekazywanie ich danych do bazy, ulepszanie UI pod kątem wygodnego monitorowania procesu.
 ## 7 Tydzień

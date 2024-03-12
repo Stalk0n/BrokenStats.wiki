@@ -3,6 +3,10 @@
 BrokenStats to aplikacja desktopowa dla graczy gry MMO RPG umożliwiająca zbieranie i analizę statystyk związanych z grą. Aplikacja została zaprojektowana w celu dostarczenia użytkownikom kompleksowych informacji dotyczących ich rozgrywki oraz umożliwienia śledzenia postępów. Dzięki funkcjom takim jak zbieranie danych w czasie rzeczywistym, generowanie podsumowań sesji i analiza statystyk, użytkownicy mogą zoptymalizować swoją strategię i osiągać lepsze wyniki w grze.
 ![976fb3c11dfd4115a267b6efc9c355be](https://github.com/Stalk0n/BrokenStats/assets/114753995/2dfd94df-8bd8-4402-8cc2-105f3ad49b8f)
 
+Skład osobowy:
+- Chlebicz Michał
+- Cyniak Aleksander
+- Majewski Adrian
 
 # Założenia aplikacji:
  
@@ -56,8 +60,12 @@ BrokenStats to aplikacja desktopowa dla graczy gry MMO RPG umożliwiająca zbier
  Implementacja podstawowej bazy danych.
 ## 3 Tydzień
  Nauka wielowątkowości, rozróżniania pakietów oraz możliwości ich filtracji i obróbki.
+ Podział sniffera na mniejsze podfunkcje.
+ Próba połączenia sniffera z interfejsem graficznym i podstawową bazą danych.
 ## 4 Tydzień
- Implementacja wielowątkowości, by sniffer mógł bezproblemowo działać w tle nie zakłócając działania UI.
+ Implementacja wielowątkowości, by sniffer mógł bezproblemowo działać w tle nie zakłócając działania UI. 
+ Rozwój UI.
+ Implementacja właściwej bazy danych oraz rodzielenie przynajmniej dwóch rodzajów danych do dwóch odrębnych tabel.
 ## 5 Tydzień
  Rozpoznanie odpowiednich pakietów i implementacja mechanizmu ich wyłapywania, dalszy rozwój interfejsu użytkownika.
 ## 6 Tydzień
@@ -69,4 +77,4 @@ BrokenStats to aplikacja desktopowa dla graczy gry MMO RPG umożliwiająca zbier
 ## 9 Tydzień
  Implementacja możliwości wczytania i kontynuacji sesji, ulepszanie interfejsu użytkownika dla wygodnego zarządzania sesjami.
 ## 10 Tydzień
- Rozbudowa funkcji zbierania statystyk, integracja z UI do prezentacji statystyk trafień, pozycji i profesji w drużynie gracza.
+ Rozbudowa funkcji zbierania statystyk, integracja z UI do prezentacji statystyk trafień konkretnych pozycji i profesji w drużynie gracza.
